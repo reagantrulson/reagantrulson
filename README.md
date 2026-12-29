@@ -1,6 +1,6 @@
 # Hi, my name is Reagan Trulson 🪐
 
-I am a B.S. Applied Mathematics student at Utah State University, graduating Spring 2027 after three-year timeline with a 4.0 GPA. I am researching nonlinear observability theory and its applications to astrodynamics and orbit determination under Dr. Erin Beckman and Dr. Jackson Kulik.
+I am a B.S. Applied Mathematics student at Utah State University, graduating Spring 2027 after a three-year timeline and with a 4.0 GPA. I am researching nonlinear observability theory and its applications to astrodynamics and orbit determination under Dr. Erin Beckman and Dr. Jackson Kulik.
 
 Working at the intersection of numerical analysis, probability, and orbital mechanics — building
 Python simulations and experimenting with new statistical approaches where classical mathematical tools break down for nonlinear systems.
