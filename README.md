@@ -6,11 +6,7 @@ Working at the intersection of numerical analysis, probability, and orbital mech
 
 ### Current Research
 
-Investigating how much a satellite's future state can be reconstructed from partial, noisy
-measurements — and where linear observability theory's classical assumptions fail once the
-underlying dynamics are nonlinear. Beginning work with solutions for orbital uncertainty
-propagation — investigating how these results connect to and extend the observability
-framework above.
+Investigating solutions to the Fokker-Planck equation for orbital uncertainty. Explored how much a satellite's future state can be reconstructed from noisy partial measurements and where linear observability theory's classical assumptions fail once the underlying dynamics are nonlinear. 
 
 - **[Undergrad-Research-Trulson](https://github.com/reagantrulson/Undergrad-Research-Trulson)** —
   Full observability pipeline for the two-satellite liaison problem (orbit simulation, State
@@ -35,6 +31,7 @@ Methods · Linear Algebra · Probability
 
 - **President**, Association for Women in Mathematics – USU chapter
 - Member, Society for Industrial and Applied Mathematics (SIAM) – USU chapter
+- **Scholar of the Year** for USU College of Arts and Sciences (2026-27)
 - **USU A-Pin Award** for academic excellence (2025, 2026)
 
 ### Extracurriculars
