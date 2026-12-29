@@ -2,7 +2,7 @@
 
 I am a B.S. Applied Mathematics student at Utah State University, graduating Spring 2027 after a three-year timeline and with a 4.0 GPA. I am researching nonlinear observability theory and its applications to astrodynamics and orbit determination under Dr. Erin Beckman and Dr. Jackson Kulik.
 
-Working at the intersection of numerical analysis, probability, and orbital mechanics with Python simulations and new statistical approaches.
+Working at the intersection of numerical analysis, probability, and orbital mechanics with Python simulations and experimenting with new statistical approaches.
 
 ### Current Research
 
